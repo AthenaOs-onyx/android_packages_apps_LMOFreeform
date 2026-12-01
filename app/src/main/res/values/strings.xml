@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">LMOFreeform</string>
+    <string name="freeform_close">Close</string>
+    <string name="freeform_back">Back</string>
 </resources>

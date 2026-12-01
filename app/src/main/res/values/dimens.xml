@@ -9,4 +9,6 @@
     <dimen name="minimized_container_width">88dp</dimen>
     <!-- icon (64dp) + padding(2*4dp) -->
     <dimen name="minimized_container_height">72dp</dimen>
+
+    <dimen name="bar_icon_size">20dp</dimen>
 </resources>

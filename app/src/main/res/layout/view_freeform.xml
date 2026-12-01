@@ -109,10 +109,11 @@
                 app:layout_constraintStart_toEndOf="@id/leftScale"
                 app:layout_constraintTop_toTopOf="parent">
 
-                <View
-                    android:layout_width="4dp"
-                    android:layout_height="4dp"
-                    android:background="@drawable/bar_corners_bg" />
+                <ImageView
+                    android:layout_width="@dimen/bar_icon_size"
+                    android:layout_height="@dimen/bar_icon_size"
+                    android:contentDescription="@string/freeform_close"
+                    android:src="@drawable/ic_freeform_close" />
             </LinearLayout>
 
             <LinearLayout
@@ -145,10 +146,11 @@
                 app:layout_constraintStart_toStartOf="@+id/guideline3"
                 app:layout_constraintTop_toTopOf="parent">
 
-                <View
-                    android:layout_width="4dp"
-                    android:layout_height="4dp"
-                    android:background="@drawable/bar_corners_bg" />
+                <ImageView
+                    android:layout_width="@dimen/bar_icon_size"
+                    android:layout_height="@dimen/bar_icon_size"
+                    android:contentDescription="@string/freeform_back"
+                    android:src="@drawable/ic_freeform_back" />
             </LinearLayout>
 
             <LinearLayout
