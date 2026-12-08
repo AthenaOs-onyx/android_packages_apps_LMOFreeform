@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese (Brazil), ATHENA -->
+<resources>
+    <string name="app_name">Barra lateral</string>
+    <string name="enable_sideline">Usar a barra lateral</string>
+    <string name="sidebar_label">Barra lateral</string>
+    <string name="sidebar_summary">Abra apps rapidamente em uma janela flutuante</string>
+    <string name="sidebar_app_setting_label">Apps fixados</string>
+    <string name="sidebar_settings_description">Abrir as configurações da barra lateral</string>
+    <string name="sidebar_predicted_apps">Mostrar sugestões de apps</string>
+    <string name="sidebar_predicted_apps_summary">Mostra até 6 apps sugeridos abaixo dos apps fixados</string>
+    <string name="sidebar_app_suggested_summary">Aparece agora como app sugerido. Ative para fixá-lo no topo.</string>
+</resources>

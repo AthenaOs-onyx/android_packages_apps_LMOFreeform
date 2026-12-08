@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese (Brazil), ATHENA -->
+<resources>
+    <string name="freeform_close">Fechar</string>
+    <string name="freeform_back">Voltar</string>
+</resources>
